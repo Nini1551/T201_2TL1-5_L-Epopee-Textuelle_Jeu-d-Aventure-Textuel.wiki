@@ -1,2 +1,2 @@
 # MVP / Prototype
-La première itération, constituant le Minimum Viable Product, consistera en ....
+La première itération, constituant le Minimum Viable Product, consistera en une aventure tutoriel du logiciel définitif. Elle sera disponible via une page web. L'aventure sera solitaire et présentera au joueur différentes étapes parmi celles-ci : la création de son personnage, la prise en main de l'interface, la mise en contexte du scénario, différentes épreuves qu'il aura à parcourir et le dénouement final
