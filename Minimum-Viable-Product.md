@@ -11,3 +11,4 @@ Le logiciel sera disponible via une page web qui sera séparée en plusieurs par
  - Un historique de l'histoire de l'aventure (l'ensemble de la narration et des actions du joueur)
  - Un champ de texte où le joueur précisera ses choix ou ses actions 
  - Une zone comprenant l'ensemble des caractéristiques du personnage ainsi que son inventaire, ce qui aidera la prise de décision du joueur
+ - Une zone servant à illustrer l'aventure via des images
