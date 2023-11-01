@@ -116,11 +116,7 @@ L'aventure sera en solitaire et présentera au joueur différentes étapes parmi
 3. Différentes épreuves que le joueur devra parcourir
 4. Un dénouement final présentant un boss de fin d'aventure  
   
-Le logiciel sera disponible via une page web qui sera séparée en plusieurs parties :  
-- Un historique de l'histoire de l'aventure (l'ensemble de la narration et des actions du joueur)
-- Un champ de texte où le joueur précisera ses choix ou ses actions
-- Une zone comprenant l'ensemble des caractéristiques du personnage ainsi que son inventaire, ce qui aidera la prise de décision du joueur
-- Une zone servant à illustrer l'aventure via des images  
+Le logiciel sera accessible via des lignes de commandes. Chaque segment de narration sera interrompu par les choix du joueur, présentés sous forme d'une liste numérotée. En fonction de la réponse du joueur, qui est considérée comme valide si elle correspond à un numéro de la liste, un texte de narration spécifique s'affichera. Ce processus se répétera jusqu'à la conclusion de l'histoire du personnage. Après cela, le joueur aura la possibilité de recommencer une nouvelle partie.  
   
 Le MVP sera mis à la disponibilité de la cliente la semaine du 6 novembre 2023.  
   
