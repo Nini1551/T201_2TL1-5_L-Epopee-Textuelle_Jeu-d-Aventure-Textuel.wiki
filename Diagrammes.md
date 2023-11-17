@@ -7,7 +7,9 @@ Un joueur est un utilisateur qui a un identifiant de joueur. Chaque joueur peut 
   
 Un personnage-joueur a un nom, certaines compétences et un inventaire. Un inventaire répertorie la quantité de chaque type d'objet du personnage. Ses informations peuvent être affichées sous un certain format.  
   
-Une aventure est jouée par au moins un personnage-joueur. Un personnage-joueur peut jouer plusieurs aventures. Une aventure garde en mémoire le chemin de son fichier de sauvegarde d'où elle pourra tirer sa progression. La progression d'un joueur dans une aventure consiste au choix actuel dans lequel son personnage se situe. En lançant une partie, le joueur pourra choisir de nouveaux choix jusqu'à la fin de l'aventure. Si le joueur est perdu dans l'histoire, il peut toujours demander d'afficher l'entièreté de la narration qu'il a parcouru à ce moment-là. Une aventure est lié à un scénario.  
+Une aventure est jouée par au moins un personnage-joueur. Un personnage-joueur peut jouer plusieurs aventures. Une aventure garde en mémoire le chemin de son fichier de sauvegarde d'où elle pourra tirer sa progression. La progression d'un joueur dans une aventure consiste au choix actuel dans lequel son personnage se situe. Le joueur peut sauvegarder la partie. Si le joueur est perdu dans l'histoire, il peut toujours demander d'afficher l'entièreté de la narration qu'il a parcouru à ce moment-là. Une aventure est lié à un scénario.  
+  
+Une aventure peut être lancée. En lançant une partie, le joueur pourra choisir de nouveaux choix jusqu'à la fin de l'aventure. lancé Une aventure peut être lancée sous forme de lignes de commandes ou via une interface utilisateur.
   
 Un scénario contient son premier choix, le choix d'introduction, ainsi qu'un nom et un identifiant de scénario. L'entièreté du scénario peut être affiché sous un certain format.  
   
